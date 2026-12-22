@@ -29,6 +29,10 @@ python3 -B src/p151_atlas.py
 
 ## Credits
 
-No new licence is granted. Problem source: [Thomas Bloom's page](https://www.erdosproblems.com/151). Other problems: [index](https://github.com/cubres/erdos-research-index).
+Problem source: [Thomas Bloom's page](https://www.erdosproblems.com/151). Other problems: [index](https://github.com/cubres/erdos-research-index).
+
+## Licence
+
+Our own programs are under the [MIT licence](LICENSE). Manuscripts and third-party material are not covered by it.
 
 Working log: [docs/LOG.md](docs/LOG.md).
